@@ -1,0 +1,80 @@
+---
+title: "Predicting Football Injuries Before the Season Starts"
+subtitle: "A Complete Machine-Learning Workflow with Logistic Regression and SVM"
+author: "Yixin Yang"
+date: "2026-12-07"
+categories: [Machine Learning, Python, Sports Analytics]
+format:
+  html:
+    toc: true
+    number-sections: false
+    fig-cap-location: bottom
+    theme: cosmo
+resources:
+  - blog10_analysis.py
+  - data.xlsx
+  - requirements.txt
+  - test_results.csv
+---
+
+*Computational Methods for Economists — Blog Post 10*
+
+## Why Predict Football Injuries?
+
+As a university football player, I have seen injuries interrupt training and weaken a team's lineup. Could information available before a season help identify players who may need closer attention?
+
+This post revisits an undergraduate project using the [University Football Injury Prediction Dataset on Kaggle](https://www.kaggle.com/datasets/yuanchunhong/university-football-injury-prediction-dataset/data). I compare logistic regression and a support vector machine (SVM) against a simple benchmark, emphasizing validation and interpretation rather than model complexity. The goal is to predict the dataset's binary next-season injury label, not to diagnose individual athletes.
+
+## Step 1: Prepare and Check the Data
+
+The supplied dataset contains 800 observations and 18 predictors, including age, playing position, training hours, previous injuries, fitness scores, sleep, and stress. Exactly 400 observations have an injury label of one.
+
+My audit found no missing values or fully duplicated rows. Heights and weights were positive, ages ranged from 18 to 24, and BMI matched weight divided by squared height in metres. No records needed removal or imputation. These checks establish internal consistency, not the validity of the original measurements.
+
+I one-hot encoded playing position and standardized numerical predictors. Both steps belong to a preprocessing pipeline fitted within training folds, preventing validation information from influencing learned transformations.
+
+## Step 2: Train, Tune, and Choose
+
+I retained the original stratified 80/20 split: 640 training observations and 160 test observations, using random seed 42. Five shared, shuffled stratified folds within the training sample guided hyperparameter selection.
+
+The benchmark assigns everyone the training injury prevalence, 0.5. Logistic regression tunes its regularization parameter, $C$. SVM compares linear and radial-basis-function kernels while tuning $C$ and, for the latter, $\gamma$.
+
+Mean cross-validation ROC-AUC is the primary tuning criterion because it measures risk ranking across classification thresholds. Recall and precision describe performance at the default decision boundaries. I fixed a simplicity rule before this reanalysis's test evaluation: prefer logistic regression when its cross-validation AUC is within 0.01 of the best algorithm.
+
+Logistic regression achieved a cross-validation AUC of **0.9911**, versus **0.9907** for SVM. Its selected $C$ was 0.01; SVM selected an RBF kernel with $C=0.1$ and $\gamma=0.01$. Logistic regression therefore became the final choice before comparing test results. The small CV difference does not establish statistical superiority.
+
+## Step 3: Evaluate on the Test Sample
+
+| Model | Accuracy | Precision | Recall | F1 | ROC-AUC |
+|:--|--:|--:|--:|--:|--:|
+| Simple benchmark | 50.00% | 0.00% | 0.00% | 0.0000 | 0.5000 |
+| Logistic regression | 96.88% | 97.47% | 96.25% | 0.9686 | 0.9983 |
+| SVM | 97.50% | 98.72% | 96.25% | 0.9747 | 0.9983 |
+
+The benchmark's tied probabilities yield class-zero predictions, explaining its zero recall. Both learned models substantially outperform it in this sample. Their ROC and precision–recall curves nearly overlap.
+
+![Test ROC and precision–recall curves. AP denotes average precision.](figure1_test_curves.png){#fig-test-curves width="100%"}
+
+Both models identified 77 of 80 injury-labelled players, missing three. Logistic regression produced two false alarms; SVM produced one. Thus, their accuracy difference represents just one player. Missing an injury matters for prevention, but this workflow evaluates default boundaries rather than optimizing a high-recall intervention policy.
+
+![Confusion matrices for the same 160 test observations.](figure2_confusion_matrices.png){#fig-confusion width="100%"}
+
+## Step 4: Explain What the Model Learned
+
+I used permutation importance to examine the selected model: shuffle one test predictor, measure the decrease in ROC-AUC, and repeat 30 times. Stress, reaction time, and sleep produced the largest average decreases.
+
+![Logistic regression permutation importance. Error bars show variation across shuffles, not confidence intervals.](figure3_permutation_importance.png){#fig-permutation width="90%"}
+
+Signed standardized coefficients add direction. Higher stress and slower reaction times are associated with higher fitted risk, while longer sleep and higher balance scores are associated with lower fitted risk, conditional on other predictors.
+
+![Signed coefficients for numerical predictors, measured per training-set standard deviation.](figure4_logistic_coefficients.png){#fig-coefficients width="90%"}
+
+These are predictive associations, not causal effects. Correlated predictors can share information, and coefficient magnitudes are not contribution percentages. The importance analysis explains the fitted model without feeding test information back into feature selection.
+
+## Conclusion and Limitations
+
+I would retain logistic regression for its comparable discrimination and clearer interpretation. However, this is a reanalysis: the original project's test sample had already been inspected, so it is a reused holdout rather than fresh independent validation. The balanced sample may not reflect real team injury prevalence, and source collection details require verification. Validation on new teams or seasons is essential before practical deployment.
+
+## Reproduce This Analysis
+
+Download the [Python analysis file](blog10_analysis.py){download="blog10_analysis.py"}, [dataset used here (Excel)](data.xlsx){download="data.xlsx"}, and [dependency list](requirements.txt){download="requirements.txt"}. Keep them together, install dependencies with `pip install -r requirements.txt`, and run `python blog10_analysis.py`. The script regenerates figures and tables in `results/`. The [test-results CSV](test_results.csv){download="test_results.csv"} is also available.
