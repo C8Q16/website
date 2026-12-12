@@ -1,0 +1,95 @@
+---
+title: "When the Fed Tightens: A Bayesian SVAR Study of US Homebuilding"
+subtitle: "Tracing Monetary Policy Shocks with MCMC and Posterior Impulse Responses"
+author: "Yixin Yang"
+date: "2026-12-12"
+categories: [Macroeconomics, Bayesian Analysis, Python]
+format:
+  html:
+    toc: true
+    number-sections: false
+    fig-cap-location: bottom
+    theme: cosmo
+    embed-resources: true
+    code-fold: true
+execute:
+  enabled: false
+resources:
+  - blog11_housing_svar.ipynb
+  - results/fred_raw.csv
+  - results/model_data.csv
+  - results/mcmc_diagnostics.csv
+  - results/irf_summary.csv
+  - results/run_metadata.json
+---
+
+## A housing question
+
+Does an unexpected interest-rate increase slow US homebuilding? Higher financing costs could discourage purchases and construction, but an observed rate increase is not automatically an exogenous policy shock. The Federal Reserve also adjusts rates in response to economic conditions. I use a Bayesian structural vector autoregression (SVAR) to separate these mechanisms under explicit timing assumptions and estimate responses with posterior uncertainty.
+
+## Data and preparation
+
+I retrieved four monthly series from the [FRED observations API](https://fred.stlouisfed.org/docs/api/fred/series_observations.html), covering January 1984 through December 2007. The 288-month sample has no missing values and ends before the financial crisis. These are currently available, revised historical observations, rather than real-time vintages.
+
+| FRED series | Economic role | Transformation |
+|---|---|---|
+| `INDPRO` | Industrial activity | Monthly log change × 100 |
+| `CPIAUCSL` | Consumer prices | Monthly log change × 100 |
+| `HOUST` | New housing construction | Monthly log change × 100 |
+| `FEDFUNDS` | Policy interest rate | Percentage-point level |
+
+Housing starts measure construction beginning, not house prices or sales. CPI changes measure monthly inflation, without annualization. I standardize the transformed variables and estimate a VAR with an intercept and six monthly lags, leaving 281 usable observations. The growth-rate specification reduces reliance on stable dynamics in trending index levels; it does not guarantee stationarity.
+
+![Raw monthly series in the study window. Housing starts are reported at a seasonally adjusted annual rate.](results/01_data.png){#fig-data}
+
+## From forecast errors to economic shocks
+
+The reduced-form model is
+
+$$
+y_t=c+\sum_{\ell=1}^{6}A_\ell y_{t-\ell}+u_t,
+\qquad u_t\sim N(0,\Sigma).
+$$
+
+Its residuals are unexpected movements conditional on the model, but can mix policy, demand, and supply shocks. Estimating $\Sigma$ alone cannot separate them: multiple structural impact matrices can generate the same residual covariance.
+
+I impose $u_t=P\varepsilon_t$, where $PP'=\Sigma$, structural shocks have identity covariance, and $P$ is lower triangular. The recursive order is production growth, inflation, housing-start growth, then the interest rate. Consequently, policy can respond immediately to the other variables' shocks, while production, prices, and construction cannot respond to policy within the impact month. Their zero impact responses are imposed, not empirical discoveries. The final structural shock is interpreted as monetary policy under these assumptions.
+
+## Bayesian estimation and MCMC
+
+Bayesian inference combines a prior with a Gaussian likelihood:
+
+$$
+p(B,\Sigma\mid Y)\propto p(Y\mid B,\Sigma)\,p(B\mid\Sigma)\,p(\Sigma).
+$$
+
+Here $B$ collects regression coefficients. I use a matrix-normal prior for $B\mid\Sigma$ and an inverse-Wishart prior for $\Sigma$. Minnesota-style shrinkage centers growth/inflation coefficients at zero and the interest rate's own first lag at one. Higher lags receive tighter shrinkage. Prior scales are calibrated using the standardized sample; exact hyperparameters are recorded in the downloadable metadata.
+
+A two-block Gibbs sampler alternates between coefficients conditional on covariance and covariance conditional on coefficients. Four chains each discard 1,000 warmup iterations and retain 2,000 draws, producing 8,000 posterior draws without thinning. These draws propagate parameter uncertainty through the nonlinear structural identification and response calculations. Although this conjugate model also permits direct posterior sampling, Gibbs provides a concrete MCMC implementation.
+
+![Retained chain traces and posterior distributions for selected parameters and the housing response at month 12.](results/02_mcmc_diagnostics.png){#fig-mcmc}
+
+Across coefficients, covariance elements, and selected responses, the largest rank-normalized split $\hat R$ is **1.0011**. The minimum bulk and tail effective sample sizes are approximately **6,428** and **6,520**. The sampled covariance mean differs from its analytical posterior mean by about **0.20%** in relative Frobenius norm. These checks support numerical convergence, not the economic validity of identification. Only **0.075%** of draws are dynamically unstable; all draws remain in the finite-horizon analysis.
+
+## What happens after tightening?
+
+For each draw, I scale the shock to raise the interest rate by 0.25 percentage points on impact. I cumulate growth/inflation responses within that draw before computing quantiles, recovering approximate percentage effects on levels. The interest-rate response remains in percentage points. The shaded intervals below are pointwise posterior credible intervals.
+
+![Responses to a 25-basis-point policy shock. Dark and light bands show 68% and 90% credible intervals, respectively.](results/03_impulse_responses.png){#fig-irf}
+
+| Months after shock | Housing-start median (%) | 90% credible interval (%) |
+|---|---:|---:|
+| 6 | −0.269 | [−0.573, 0.038] |
+| 12 | −0.495 | [−0.995, 0.002] |
+| 24 | −0.843 | [−1.726, 0.003] |
+| 36 | −1.099 | [−2.305, 0.026] |
+
+Construction's median response becomes progressively more negative. At month 12, approximately **94.9%** of posterior draws imply a decline. Nevertheless, each reported 90% interval includes zero: the evidence favors contraction but leaves meaningful uncertainty about its magnitude and sign. Responses describe deviations from the no-shock path, not declines from the observed starting month. Month 36 is the most negative median within the displayed window, not an established peak effect or recovery date.
+
+Industrial production also has a negative median response, while the policy-rate increase gradually fades. Prices instead rise: the CPI-level median response is approximately **0.045%** at month 12. This resembles the *price puzzle* discussed by [Boivin, Kiley, and Mishkin (2010)](https://www.federalreserve.gov/pubs/feds/2010/201026/index.html). Omitted forward-looking information is one possible explanation, not a diagnosis established here. The result cautions against treating this small recursively identified system as definitive causal evidence.
+
+The housing pattern is consistent with financing-sensitive construction, but the model does not directly measure mortgage rates or establish that channel. Further work should examine prior/lag sensitivity and alternative timing assumptions before stronger policy conclusions. Those robustness exercises have not been performed here.
+
+## Reproduce the analysis
+
+Download the [Colab-ready notebook](blog11_housing_svar.ipynb){download="blog11_housing_svar.ipynb"}, [raw monthly dataset](results/fred_raw.csv){download="fred_raw.csv"}, [transformed model data](results/model_data.csv){download="model_data.csv"}, [full MCMC diagnostics](results/mcmc_diagnostics.csv){download="mcmc_diagnostics.csv"}, [response estimates](results/irf_summary.csv){download="irf_summary.csv"}, and [model settings](results/run_metadata.json){download="run_metadata.json"}. The notebook requests a private FRED API key and regenerates the analysis and figures. No key is included in these files.

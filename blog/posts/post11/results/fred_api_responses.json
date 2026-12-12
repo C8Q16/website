@@ -1,0 +1,6978 @@
+{
+  "INDPRO": {
+    "realtime_start": "2026-12-11",
+    "realtime_end": "2026-12-11",
+    "observation_start": "1984-01-01",
+    "observation_end": "2007-12-31",
+    "units": "lin",
+    "output_type": 1,
+    "file_type": "json",
+    "order_by": "observation_date",
+    "sort_order": "asc",
+    "count": 288,
+    "offset": 0,
+    "limit": 100000,
+    "observations": [
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-01-01",
+        "value": "52.3764"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-02-01",
+        "value": "52.6046"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-03-01",
+        "value": "52.8707"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-04-01",
+        "value": "53.1882"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-05-01",
+        "value": "53.472"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-06-01",
+        "value": "53.6583"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-07-01",
+        "value": "53.8042"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-08-01",
+        "value": "53.8648"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-09-01",
+        "value": "53.7119"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-10-01",
+        "value": "53.7145"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-11-01",
+        "value": "53.8947"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-12-01",
+        "value": "53.8937"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-01-01",
+        "value": "53.876"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-02-01",
+        "value": "54.0245"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-03-01",
+        "value": "54.115"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-04-01",
+        "value": "54.0001"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-05-01",
+        "value": "54.0785"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-06-01",
+        "value": "54.0352"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-07-01",
+        "value": "53.7692"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-08-01",
+        "value": "53.932"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-09-01",
+        "value": "54.1189"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-10-01",
+        "value": "53.9571"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-11-01",
+        "value": "54.1412"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-12-01",
+        "value": "54.6389"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-01-01",
+        "value": "54.9261"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-02-01",
+        "value": "54.536"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-03-01",
+        "value": "54.1546"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-04-01",
+        "value": "54.2468"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-05-01",
+        "value": "54.3227"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-06-01",
+        "value": "54.0887"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-07-01",
+        "value": "54.4473"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-08-01",
+        "value": "54.3575"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-09-01",
+        "value": "54.5173"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-10-01",
+        "value": "54.7626"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-11-01",
+        "value": "54.9933"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-12-01",
+        "value": "55.5164"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-01-01",
+        "value": "55.3253"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-02-01",
+        "value": "56.0682"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-03-01",
+        "value": "56.1739"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-04-01",
+        "value": "56.5418"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-05-01",
+        "value": "56.9085"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-06-01",
+        "value": "57.2028"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-07-01",
+        "value": "57.5958"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-08-01",
+        "value": "58.0275"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-09-01",
+        "value": "58.2736"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-10-01",
+        "value": "59.0557"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-11-01",
+        "value": "59.341"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-12-01",
+        "value": "59.6577"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-01-01",
+        "value": "59.6315"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-02-01",
+        "value": "59.9275"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-03-01",
+        "value": "60.0809"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-04-01",
+        "value": "60.4291"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-05-01",
+        "value": "60.2971"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-06-01",
+        "value": "60.4572"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-07-01",
+        "value": "60.4639"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-08-01",
+        "value": "60.7635"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-09-01",
+        "value": "60.5883"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-10-01",
+        "value": "60.8634"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-11-01",
+        "value": "61.0057"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-12-01",
+        "value": "61.2593"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-01-01",
+        "value": "61.4326"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-02-01",
+        "value": "61.1709"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-03-01",
+        "value": "61.3302"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-04-01",
+        "value": "61.3303"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-05-01",
+        "value": "60.9713"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-06-01",
+        "value": "60.9566"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-07-01",
+        "value": "60.3634"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-08-01",
+        "value": "60.9515"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-09-01",
+        "value": "60.7792"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-10-01",
+        "value": "60.7112"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-11-01",
+        "value": "60.909"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-12-01",
+        "value": "61.2286"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-01-01",
+        "value": "60.9018"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-02-01",
+        "value": "61.4618"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-03-01",
+        "value": "61.7678"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-04-01",
+        "value": "61.6119"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-05-01",
+        "value": "61.7973"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-06-01",
+        "value": "61.997"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-07-01",
+        "value": "61.882"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-08-01",
+        "value": "62.1026"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-09-01",
+        "value": "62.1233"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-10-01",
+        "value": "61.7706"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-11-01",
+        "value": "60.9852"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-12-01",
+        "value": "60.5228"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-01-01",
+        "value": "60.317"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-02-01",
+        "value": "59.8759"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-03-01",
+        "value": "59.538"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-04-01",
+        "value": "59.7106"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-05-01",
+        "value": "60.2763"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-06-01",
+        "value": "60.7625"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-07-01",
+        "value": "60.9402"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-08-01",
+        "value": "60.9559"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-09-01",
+        "value": "61.4658"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-10-01",
+        "value": "61.4555"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-11-01",
+        "value": "61.3631"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-12-01",
+        "value": "61.0554"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-01-01",
+        "value": "60.73"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-02-01",
+        "value": "61.1651"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-03-01",
+        "value": "61.7034"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-04-01",
+        "value": "62.1801"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-05-01",
+        "value": "62.3942"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-06-01",
+        "value": "62.4219"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-07-01",
+        "value": "62.9979"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-08-01",
+        "value": "62.6462"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-09-01",
+        "value": "62.868"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-10-01",
+        "value": "63.303"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-11-01",
+        "value": "63.5377"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-12-01",
+        "value": "63.6309"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-01-01",
+        "value": "63.8716"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-02-01",
+        "value": "64.1706"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-03-01",
+        "value": "64.1254"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-04-01",
+        "value": "64.2912"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-05-01",
+        "value": "64.0497"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-06-01",
+        "value": "64.1848"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-07-01",
+        "value": "64.3468"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-08-01",
+        "value": "64.2685"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-09-01",
+        "value": "64.6224"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-10-01",
+        "value": "65.1221"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-11-01",
+        "value": "65.4162"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-12-01",
+        "value": "65.7921"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-01-01",
+        "value": "65.9778"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-02-01",
+        "value": "66.0179"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-03-01",
+        "value": "66.7005"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-04-01",
+        "value": "67.0891"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-05-01",
+        "value": "67.399"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-06-01",
+        "value": "67.8462"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-07-01",
+        "value": "67.9362"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-08-01",
+        "value": "68.3868"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-09-01",
+        "value": "68.6171"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-10-01",
+        "value": "69.1899"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-11-01",
+        "value": "69.6597"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-12-01",
+        "value": "70.3509"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-01-01",
+        "value": "70.4595"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-02-01",
+        "value": "70.3689"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-03-01",
+        "value": "70.4887"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-04-01",
+        "value": "70.3633"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-05-01",
+        "value": "70.707"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-06-01",
+        "value": "70.9341"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-07-01",
+        "value": "70.6313"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-08-01",
+        "value": "71.5692"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-09-01",
+        "value": "71.872"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-10-01",
+        "value": "71.7632"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-11-01",
+        "value": "71.9515"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-12-01",
+        "value": "72.1835"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-01-01",
+        "value": "71.757"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-02-01",
+        "value": "72.8034"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-03-01",
+        "value": "72.729"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-04-01",
+        "value": "73.4613"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-05-01",
+        "value": "74.021"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-06-01",
+        "value": "74.5723"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-07-01",
+        "value": "74.5749"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-08-01",
+        "value": "74.9528"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-09-01",
+        "value": "75.4227"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-10-01",
+        "value": "75.4561"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-11-01",
+        "value": "76.1385"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-12-01",
+        "value": "76.5743"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-01-01",
+        "value": "76.7128"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-02-01",
+        "value": "77.5935"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-03-01",
+        "value": "78.0859"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-04-01",
+        "value": "78.1772"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-05-01",
+        "value": "78.599"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-06-01",
+        "value": "78.9333"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-07-01",
+        "value": "79.6037"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-08-01",
+        "value": "80.4094"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-09-01",
+        "value": "81.1601"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-10-01",
+        "value": "81.903"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-11-01",
+        "value": "82.553"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-12-01",
+        "value": "82.9078"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-01-01",
+        "value": "83.251"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-02-01",
+        "value": "83.3994"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-03-01",
+        "value": "83.4521"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-04-01",
+        "value": "83.7258"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-05-01",
+        "value": "84.2881"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-06-01",
+        "value": "83.7687"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-07-01",
+        "value": "83.437"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-08-01",
+        "value": "85.1494"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-09-01",
+        "value": "85.1087"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-10-01",
+        "value": "85.6959"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-11-01",
+        "value": "85.6107"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-12-01",
+        "value": "85.9656"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-01-01",
+        "value": "86.3114"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-02-01",
+        "value": "86.809"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-03-01",
+        "value": "87.0036"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-04-01",
+        "value": "87.1756"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-05-01",
+        "value": "87.7093"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-06-01",
+        "value": "87.6412"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-07-01",
+        "value": "88.1491"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-08-01",
+        "value": "88.5122"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-09-01",
+        "value": "88.1902"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-10-01",
+        "value": "89.3296"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-11-01",
+        "value": "89.7842"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-12-01",
+        "value": "90.4865"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-01-01",
+        "value": "90.3819"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-02-01",
+        "value": "90.7023"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-03-01",
+        "value": "91.0632"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-04-01",
+        "value": "91.6361"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-05-01",
+        "value": "91.8921"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-06-01",
+        "value": "91.948"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-07-01",
+        "value": "91.7973"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-08-01",
+        "value": "91.5609"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-09-01",
+        "value": "92.0119"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-10-01",
+        "value": "91.6857"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-11-01",
+        "value": "91.7138"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-12-01",
+        "value": "91.3829"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-01-01",
+        "value": "90.9179"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-02-01",
+        "value": "90.3081"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-03-01",
+        "value": "90.1256"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-04-01",
+        "value": "89.7785"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-05-01",
+        "value": "89.3502"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-06-01",
+        "value": "88.873"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-07-01",
+        "value": "88.3049"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-08-01",
+        "value": "88.2046"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-09-01",
+        "value": "87.781"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-10-01",
+        "value": "87.5572"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-11-01",
+        "value": "87.035"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-12-01",
+        "value": "86.9729"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-01-01",
+        "value": "87.5517"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-02-01",
+        "value": "87.5612"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-03-01",
+        "value": "88.2195"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-04-01",
+        "value": "88.653"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-05-01",
+        "value": "89.0148"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-06-01",
+        "value": "89.7329"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-07-01",
+        "value": "89.6878"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-08-01",
+        "value": "89.585"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-09-01",
+        "value": "89.664"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-10-01",
+        "value": "89.483"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-11-01",
+        "value": "89.9665"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-12-01",
+        "value": "89.4211"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-01-01",
+        "value": "90.1686"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-02-01",
+        "value": "90.2626"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-03-01",
+        "value": "90.0261"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-04-01",
+        "value": "89.4893"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-05-01",
+        "value": "89.4476"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-06-01",
+        "value": "89.5426"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-07-01",
+        "value": "89.9981"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-08-01",
+        "value": "89.8044"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-09-01",
+        "value": "90.4089"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-10-01",
+        "value": "90.5494"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-11-01",
+        "value": "91.1607"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-12-01",
+        "value": "91.1665"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-01-01",
+        "value": "91.3274"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-02-01",
+        "value": "91.8947"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-03-01",
+        "value": "91.567"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-04-01",
+        "value": "91.906"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-05-01",
+        "value": "92.5855"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-06-01",
+        "value": "91.8789"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-07-01",
+        "value": "92.5646"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-08-01",
+        "value": "92.6353"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-09-01",
+        "value": "92.7678"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-10-01",
+        "value": "93.5899"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-11-01",
+        "value": "93.8019"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-12-01",
+        "value": "94.5219"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-01-01",
+        "value": "94.8534"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-02-01",
+        "value": "95.5463"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-03-01",
+        "value": "95.4358"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-04-01",
+        "value": "95.6194"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-05-01",
+        "value": "95.7031"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-06-01",
+        "value": "96.1134"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-07-01",
+        "value": "95.7979"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-08-01",
+        "value": "96.1073"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-09-01",
+        "value": "94.2601"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-10-01",
+        "value": "95.4112"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-11-01",
+        "value": "96.4844"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-12-01",
+        "value": "96.9471"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-01-01",
+        "value": "97.1149"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-02-01",
+        "value": "97.1534"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-03-01",
+        "value": "97.3816"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-04-01",
+        "value": "97.6578"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-05-01",
+        "value": "97.6712"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-06-01",
+        "value": "97.9678"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-07-01",
+        "value": "97.9022"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-08-01",
+        "value": "98.3315"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-09-01",
+        "value": "98.1849"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-10-01",
+        "value": "98.092"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-11-01",
+        "value": "98.055"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-12-01",
+        "value": "99.0348"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-01-01",
+        "value": "98.6811"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-02-01",
+        "value": "99.6015"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-03-01",
+        "value": "99.787"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-04-01",
+        "value": "100.4563"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-05-01",
+        "value": "100.549"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-06-01",
+        "value": "100.6024"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-07-01",
+        "value": "100.473"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-08-01",
+        "value": "100.6769"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-09-01",
+        "value": "100.9092"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-10-01",
+        "value": "100.6442"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-11-01",
+        "value": "101.1638"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-12-01",
+        "value": "101.1665"
+      }
+    ]
+  },
+  "CPIAUCSL": {
+    "realtime_start": "2026-12-11",
+    "realtime_end": "2026-12-11",
+    "observation_start": "1984-01-01",
+    "observation_end": "2007-12-31",
+    "units": "lin",
+    "output_type": 1,
+    "file_type": "json",
+    "order_by": "observation_date",
+    "sort_order": "asc",
+    "count": 288,
+    "offset": 0,
+    "limit": 100000,
+    "observations": [
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-01-01",
+        "value": "102.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-02-01",
+        "value": "102.6"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-03-01",
+        "value": "102.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-04-01",
+        "value": "103.3"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-05-01",
+        "value": "103.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-06-01",
+        "value": "103.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-07-01",
+        "value": "104.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-08-01",
+        "value": "104.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-09-01",
+        "value": "104.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-10-01",
+        "value": "105.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-11-01",
+        "value": "105.3"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-12-01",
+        "value": "105.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-01-01",
+        "value": "105.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-02-01",
+        "value": "106.3"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-03-01",
+        "value": "106.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-04-01",
+        "value": "107.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-05-01",
+        "value": "107.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-06-01",
+        "value": "107.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-07-01",
+        "value": "107.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-08-01",
+        "value": "107.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-09-01",
+        "value": "108.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-10-01",
+        "value": "108.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-11-01",
+        "value": "109.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-12-01",
+        "value": "109.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-01-01",
+        "value": "109.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-02-01",
+        "value": "109.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-03-01",
+        "value": "109.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-04-01",
+        "value": "108.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-05-01",
+        "value": "109.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-06-01",
+        "value": "109.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-07-01",
+        "value": "109.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-08-01",
+        "value": "109.6"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-09-01",
+        "value": "110.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-10-01",
+        "value": "110.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-11-01",
+        "value": "110.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-12-01",
+        "value": "110.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-01-01",
+        "value": "111.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-02-01",
+        "value": "111.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-03-01",
+        "value": "112.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-04-01",
+        "value": "112.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-05-01",
+        "value": "113.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-06-01",
+        "value": "113.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-07-01",
+        "value": "113.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-08-01",
+        "value": "114.3"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-09-01",
+        "value": "114.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-10-01",
+        "value": "115.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-11-01",
+        "value": "115.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-12-01",
+        "value": "115.6"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-01-01",
+        "value": "116.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-02-01",
+        "value": "116.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-03-01",
+        "value": "116.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-04-01",
+        "value": "117.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-05-01",
+        "value": "117.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-06-01",
+        "value": "118.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-07-01",
+        "value": "118.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-08-01",
+        "value": "119.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-09-01",
+        "value": "119.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-10-01",
+        "value": "119.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-11-01",
+        "value": "120.3"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-12-01",
+        "value": "120.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-01-01",
+        "value": "121.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-02-01",
+        "value": "121.6"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-03-01",
+        "value": "122.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-04-01",
+        "value": "123.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-05-01",
+        "value": "123.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-06-01",
+        "value": "124.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-07-01",
+        "value": "124.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-08-01",
+        "value": "124.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-09-01",
+        "value": "124.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-10-01",
+        "value": "125.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-11-01",
+        "value": "125.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-12-01",
+        "value": "126.3"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-01-01",
+        "value": "127.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-02-01",
+        "value": "128.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-03-01",
+        "value": "128.6"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-04-01",
+        "value": "128.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-05-01",
+        "value": "129.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-06-01",
+        "value": "129.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-07-01",
+        "value": "130.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-08-01",
+        "value": "131.6"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-09-01",
+        "value": "132.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-10-01",
+        "value": "133.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-11-01",
+        "value": "133.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-12-01",
+        "value": "134.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-01-01",
+        "value": "134.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-02-01",
+        "value": "134.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-03-01",
+        "value": "134.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-04-01",
+        "value": "135.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-05-01",
+        "value": "135.6"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-06-01",
+        "value": "136.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-07-01",
+        "value": "136.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-08-01",
+        "value": "136.6"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-09-01",
+        "value": "137.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-10-01",
+        "value": "137.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-11-01",
+        "value": "137.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-12-01",
+        "value": "138.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-01-01",
+        "value": "138.3"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-02-01",
+        "value": "138.6"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-03-01",
+        "value": "139.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-04-01",
+        "value": "139.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-05-01",
+        "value": "139.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-06-01",
+        "value": "140.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-07-01",
+        "value": "140.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-08-01",
+        "value": "140.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-09-01",
+        "value": "141.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-10-01",
+        "value": "141.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-11-01",
+        "value": "142.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-12-01",
+        "value": "142.3"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-01-01",
+        "value": "142.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-02-01",
+        "value": "143.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-03-01",
+        "value": "143.3"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-04-01",
+        "value": "143.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-05-01",
+        "value": "144.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-06-01",
+        "value": "144.3"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-07-01",
+        "value": "144.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-08-01",
+        "value": "144.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-09-01",
+        "value": "145.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-10-01",
+        "value": "145.6"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-11-01",
+        "value": "146.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-12-01",
+        "value": "146.3"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-01-01",
+        "value": "146.3"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-02-01",
+        "value": "146.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-03-01",
+        "value": "147.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-04-01",
+        "value": "147.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-05-01",
+        "value": "147.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-06-01",
+        "value": "147.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-07-01",
+        "value": "148.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-08-01",
+        "value": "149.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-09-01",
+        "value": "149.3"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-10-01",
+        "value": "149.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-11-01",
+        "value": "149.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-12-01",
+        "value": "150.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-01-01",
+        "value": "150.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-02-01",
+        "value": "150.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-03-01",
+        "value": "151.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-04-01",
+        "value": "151.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-05-01",
+        "value": "152.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-06-01",
+        "value": "152.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-07-01",
+        "value": "152.6"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-08-01",
+        "value": "152.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-09-01",
+        "value": "153.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-10-01",
+        "value": "153.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-11-01",
+        "value": "153.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-12-01",
+        "value": "153.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-01-01",
+        "value": "154.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-02-01",
+        "value": "155.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-03-01",
+        "value": "155.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-04-01",
+        "value": "156.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-05-01",
+        "value": "156.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-06-01",
+        "value": "156.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-07-01",
+        "value": "157.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-08-01",
+        "value": "157.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-09-01",
+        "value": "157.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-10-01",
+        "value": "158.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-11-01",
+        "value": "158.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-12-01",
+        "value": "159.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-01-01",
+        "value": "159.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-02-01",
+        "value": "159.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-03-01",
+        "value": "159.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-04-01",
+        "value": "159.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-05-01",
+        "value": "159.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-06-01",
+        "value": "160.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-07-01",
+        "value": "160.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-08-01",
+        "value": "160.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-09-01",
+        "value": "161.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-10-01",
+        "value": "161.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-11-01",
+        "value": "161.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-12-01",
+        "value": "161.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-01-01",
+        "value": "162.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-02-01",
+        "value": "162.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-03-01",
+        "value": "162.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-04-01",
+        "value": "162.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-05-01",
+        "value": "162.6"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-06-01",
+        "value": "162.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-07-01",
+        "value": "163.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-08-01",
+        "value": "163.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-09-01",
+        "value": "163.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-10-01",
+        "value": "163.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-11-01",
+        "value": "164.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-12-01",
+        "value": "164.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-01-01",
+        "value": "164.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-02-01",
+        "value": "164.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-03-01",
+        "value": "164.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-04-01",
+        "value": "165.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-05-01",
+        "value": "166.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-06-01",
+        "value": "166.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-07-01",
+        "value": "166.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-08-01",
+        "value": "167.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-09-01",
+        "value": "167.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-10-01",
+        "value": "168.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-11-01",
+        "value": "168.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-12-01",
+        "value": "168.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-01-01",
+        "value": "169.3"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-02-01",
+        "value": "170.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-03-01",
+        "value": "171.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-04-01",
+        "value": "170.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-05-01",
+        "value": "171.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-06-01",
+        "value": "172.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-07-01",
+        "value": "172.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-08-01",
+        "value": "172.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-09-01",
+        "value": "173.6"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-10-01",
+        "value": "173.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-11-01",
+        "value": "174.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-12-01",
+        "value": "174.6"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-01-01",
+        "value": "175.6"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-02-01",
+        "value": "176.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-03-01",
+        "value": "176.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-04-01",
+        "value": "176.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-05-01",
+        "value": "177.3"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-06-01",
+        "value": "177.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-07-01",
+        "value": "177.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-08-01",
+        "value": "177.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-09-01",
+        "value": "178.1"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-10-01",
+        "value": "177.6"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-11-01",
+        "value": "177.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-12-01",
+        "value": "177.4"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-01-01",
+        "value": "177.7"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-02-01",
+        "value": "178.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-03-01",
+        "value": "178.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-04-01",
+        "value": "179.3"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-05-01",
+        "value": "179.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-06-01",
+        "value": "179.6"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-07-01",
+        "value": "180.0"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-08-01",
+        "value": "180.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-09-01",
+        "value": "180.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-10-01",
+        "value": "181.2"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-11-01",
+        "value": "181.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-12-01",
+        "value": "181.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-01-01",
+        "value": "182.600"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-02-01",
+        "value": "183.600"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-03-01",
+        "value": "183.900"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-04-01",
+        "value": "183.200"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-05-01",
+        "value": "182.900"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-06-01",
+        "value": "183.100"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-07-01",
+        "value": "183.700"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-08-01",
+        "value": "184.5"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-09-01",
+        "value": "185.100"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-10-01",
+        "value": "184.9"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-11-01",
+        "value": "185.000"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-12-01",
+        "value": "185.500"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-01-01",
+        "value": "186.300"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-02-01",
+        "value": "186.700"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-03-01",
+        "value": "187.100"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-04-01",
+        "value": "187.400"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-05-01",
+        "value": "188.200"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-06-01",
+        "value": "188.900"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-07-01",
+        "value": "189.100"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-08-01",
+        "value": "189.200"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-09-01",
+        "value": "189.800"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-10-01",
+        "value": "190.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-11-01",
+        "value": "191.700"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-12-01",
+        "value": "191.700"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-01-01",
+        "value": "191.600"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-02-01",
+        "value": "192.400"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-03-01",
+        "value": "193.100"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-04-01",
+        "value": "193.700"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-05-01",
+        "value": "193.600"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-06-01",
+        "value": "193.700"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-07-01",
+        "value": "194.900"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-08-01",
+        "value": "196.100"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-09-01",
+        "value": "198.800"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-10-01",
+        "value": "199.100"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-11-01",
+        "value": "198.100"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-12-01",
+        "value": "198.100"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-01-01",
+        "value": "199.300"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-02-01",
+        "value": "199.400"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-03-01",
+        "value": "199.700"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-04-01",
+        "value": "200.700"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-05-01",
+        "value": "201.300"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-06-01",
+        "value": "201.800"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-07-01",
+        "value": "202.900"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-08-01",
+        "value": "203.800"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-09-01",
+        "value": "202.800"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-10-01",
+        "value": "201.900"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-11-01",
+        "value": "202.000"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-12-01",
+        "value": "203.100"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-01-01",
+        "value": "203.437"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-02-01",
+        "value": "204.226"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-03-01",
+        "value": "205.288"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-04-01",
+        "value": "205.904"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-05-01",
+        "value": "206.755"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-06-01",
+        "value": "207.234"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-07-01",
+        "value": "207.603"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-08-01",
+        "value": "207.667"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-09-01",
+        "value": "208.547"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-10-01",
+        "value": "209.190"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-11-01",
+        "value": "210.834"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-12-01",
+        "value": "211.445"
+      }
+    ]
+  },
+  "HOUST": {
+    "realtime_start": "2026-12-11",
+    "realtime_end": "2026-12-11",
+    "observation_start": "1984-01-01",
+    "observation_end": "2007-12-31",
+    "units": "lin",
+    "output_type": 1,
+    "file_type": "json",
+    "order_by": "observation_date",
+    "sort_order": "asc",
+    "count": 288,
+    "offset": 0,
+    "limit": 100000,
+    "observations": [
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-01-01",
+        "value": "1897"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-02-01",
+        "value": "2260"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-03-01",
+        "value": "1663"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-04-01",
+        "value": "1851"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-05-01",
+        "value": "1774"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-06-01",
+        "value": "1843"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-07-01",
+        "value": "1732"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-08-01",
+        "value": "1586"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-09-01",
+        "value": "1698"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-10-01",
+        "value": "1590"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-11-01",
+        "value": "1689"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-12-01",
+        "value": "1612"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-01-01",
+        "value": "1711"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-02-01",
+        "value": "1632"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-03-01",
+        "value": "1800"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-04-01",
+        "value": "1821"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-05-01",
+        "value": "1680"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-06-01",
+        "value": "1676"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-07-01",
+        "value": "1684"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-08-01",
+        "value": "1743"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-09-01",
+        "value": "1676"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-10-01",
+        "value": "1834"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-11-01",
+        "value": "1698"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-12-01",
+        "value": "1942"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-01-01",
+        "value": "1972"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-02-01",
+        "value": "1848"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-03-01",
+        "value": "1876"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-04-01",
+        "value": "1933"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-05-01",
+        "value": "1854"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-06-01",
+        "value": "1847"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-07-01",
+        "value": "1782"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-08-01",
+        "value": "1807"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-09-01",
+        "value": "1687"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-10-01",
+        "value": "1681"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-11-01",
+        "value": "1623"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-12-01",
+        "value": "1833"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-01-01",
+        "value": "1774"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-02-01",
+        "value": "1784"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-03-01",
+        "value": "1726"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-04-01",
+        "value": "1614"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-05-01",
+        "value": "1628"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-06-01",
+        "value": "1594"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-07-01",
+        "value": "1575"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-08-01",
+        "value": "1605"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-09-01",
+        "value": "1695"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-10-01",
+        "value": "1515"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-11-01",
+        "value": "1656"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-12-01",
+        "value": "1400"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-01-01",
+        "value": "1271"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-02-01",
+        "value": "1473"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-03-01",
+        "value": "1532"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-04-01",
+        "value": "1573"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-05-01",
+        "value": "1421"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-06-01",
+        "value": "1478"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-07-01",
+        "value": "1467"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-08-01",
+        "value": "1493"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-09-01",
+        "value": "1492"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-10-01",
+        "value": "1522"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-11-01",
+        "value": "1569"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-12-01",
+        "value": "1563"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-01-01",
+        "value": "1621"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-02-01",
+        "value": "1425"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-03-01",
+        "value": "1422"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-04-01",
+        "value": "1339"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-05-01",
+        "value": "1331"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-06-01",
+        "value": "1397"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-07-01",
+        "value": "1427"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-08-01",
+        "value": "1332"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-09-01",
+        "value": "1279"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-10-01",
+        "value": "1410"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-11-01",
+        "value": "1351"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-12-01",
+        "value": "1251"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-01-01",
+        "value": "1551"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-02-01",
+        "value": "1437"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-03-01",
+        "value": "1289"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-04-01",
+        "value": "1248"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-05-01",
+        "value": "1212"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-06-01",
+        "value": "1177"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-07-01",
+        "value": "1171"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-08-01",
+        "value": "1115"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-09-01",
+        "value": "1110"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-10-01",
+        "value": "1014"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-11-01",
+        "value": "1145"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-12-01",
+        "value": "969"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-01-01",
+        "value": "798"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-02-01",
+        "value": "965"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-03-01",
+        "value": "921"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-04-01",
+        "value": "1001"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-05-01",
+        "value": "996"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-06-01",
+        "value": "1036"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-07-01",
+        "value": "1063"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-08-01",
+        "value": "1049"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-09-01",
+        "value": "1015"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-10-01",
+        "value": "1079"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-11-01",
+        "value": "1103"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-12-01",
+        "value": "1079"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-01-01",
+        "value": "1176"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-02-01",
+        "value": "1250"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-03-01",
+        "value": "1297"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-04-01",
+        "value": "1099"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-05-01",
+        "value": "1214"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-06-01",
+        "value": "1145"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-07-01",
+        "value": "1139"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-08-01",
+        "value": "1226"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-09-01",
+        "value": "1186"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-10-01",
+        "value": "1244"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-11-01",
+        "value": "1214"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-12-01",
+        "value": "1227"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-01-01",
+        "value": "1210"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-02-01",
+        "value": "1210"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-03-01",
+        "value": "1083"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-04-01",
+        "value": "1258"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-05-01",
+        "value": "1260"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-06-01",
+        "value": "1280"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-07-01",
+        "value": "1254"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-08-01",
+        "value": "1300"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-09-01",
+        "value": "1343"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-10-01",
+        "value": "1392"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-11-01",
+        "value": "1376"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-12-01",
+        "value": "1533"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-01-01",
+        "value": "1272"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-02-01",
+        "value": "1337"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-03-01",
+        "value": "1564"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-04-01",
+        "value": "1465"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-05-01",
+        "value": "1526"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-06-01",
+        "value": "1409"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-07-01",
+        "value": "1439"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-08-01",
+        "value": "1450"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-09-01",
+        "value": "1474"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-10-01",
+        "value": "1450"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-11-01",
+        "value": "1511"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-12-01",
+        "value": "1455"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-01-01",
+        "value": "1407"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-02-01",
+        "value": "1316"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-03-01",
+        "value": "1249"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-04-01",
+        "value": "1267"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-05-01",
+        "value": "1314"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-06-01",
+        "value": "1281"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-07-01",
+        "value": "1461"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-08-01",
+        "value": "1416"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-09-01",
+        "value": "1369"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-10-01",
+        "value": "1369"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-11-01",
+        "value": "1452"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-12-01",
+        "value": "1431"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-01-01",
+        "value": "1467"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-02-01",
+        "value": "1491"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-03-01",
+        "value": "1424"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-04-01",
+        "value": "1516"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-05-01",
+        "value": "1504"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-06-01",
+        "value": "1467"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-07-01",
+        "value": "1472"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-08-01",
+        "value": "1557"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-09-01",
+        "value": "1475"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-10-01",
+        "value": "1392"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-11-01",
+        "value": "1489"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-12-01",
+        "value": "1370"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-01-01",
+        "value": "1355"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-02-01",
+        "value": "1486"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-03-01",
+        "value": "1457"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-04-01",
+        "value": "1492"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-05-01",
+        "value": "1442"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-06-01",
+        "value": "1494"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-07-01",
+        "value": "1437"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-08-01",
+        "value": "1390"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-09-01",
+        "value": "1546"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-10-01",
+        "value": "1520"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-11-01",
+        "value": "1510"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-12-01",
+        "value": "1566"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-01-01",
+        "value": "1525"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-02-01",
+        "value": "1584"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-03-01",
+        "value": "1567"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-04-01",
+        "value": "1540"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-05-01",
+        "value": "1536"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-06-01",
+        "value": "1641"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-07-01",
+        "value": "1698"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-08-01",
+        "value": "1614"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-09-01",
+        "value": "1582"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-10-01",
+        "value": "1715"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-11-01",
+        "value": "1660"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-12-01",
+        "value": "1792"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-01-01",
+        "value": "1748"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-02-01",
+        "value": "1670"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-03-01",
+        "value": "1710"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-04-01",
+        "value": "1553"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-05-01",
+        "value": "1611"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-06-01",
+        "value": "1559"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-07-01",
+        "value": "1669"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-08-01",
+        "value": "1648"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-09-01",
+        "value": "1635"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-10-01",
+        "value": "1608"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-11-01",
+        "value": "1648"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-12-01",
+        "value": "1708"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-01-01",
+        "value": "1636"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-02-01",
+        "value": "1737"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-03-01",
+        "value": "1604"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-04-01",
+        "value": "1626"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-05-01",
+        "value": "1575"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-06-01",
+        "value": "1559"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-07-01",
+        "value": "1463"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-08-01",
+        "value": "1541"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-09-01",
+        "value": "1507"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-10-01",
+        "value": "1549"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-11-01",
+        "value": "1551"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-12-01",
+        "value": "1532"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-01-01",
+        "value": "1600"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-02-01",
+        "value": "1625"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-03-01",
+        "value": "1590"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-04-01",
+        "value": "1649"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-05-01",
+        "value": "1605"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-06-01",
+        "value": "1636"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-07-01",
+        "value": "1670"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-08-01",
+        "value": "1567"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-09-01",
+        "value": "1562"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-10-01",
+        "value": "1540"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-11-01",
+        "value": "1602"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-12-01",
+        "value": "1568"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-01-01",
+        "value": "1698"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-02-01",
+        "value": "1829"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-03-01",
+        "value": "1642"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-04-01",
+        "value": "1592"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-05-01",
+        "value": "1764"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-06-01",
+        "value": "1717"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-07-01",
+        "value": "1655"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-08-01",
+        "value": "1633"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-09-01",
+        "value": "1804"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-10-01",
+        "value": "1648"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-11-01",
+        "value": "1753"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-12-01",
+        "value": "1788"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-01-01",
+        "value": "1853"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-02-01",
+        "value": "1629"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-03-01",
+        "value": "1726"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-04-01",
+        "value": "1643"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-05-01",
+        "value": "1751"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-06-01",
+        "value": "1867"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-07-01",
+        "value": "1897"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-08-01",
+        "value": "1833"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-09-01",
+        "value": "1939"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-10-01",
+        "value": "1967"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-11-01",
+        "value": "2083"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-12-01",
+        "value": "2057"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-01-01",
+        "value": "1911"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-02-01",
+        "value": "1846"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-03-01",
+        "value": "1998"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-04-01",
+        "value": "2003"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-05-01",
+        "value": "1981"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-06-01",
+        "value": "1828"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-07-01",
+        "value": "2002"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-08-01",
+        "value": "2024"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-09-01",
+        "value": "1905"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-10-01",
+        "value": "2072"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-11-01",
+        "value": "1782"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-12-01",
+        "value": "2042"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-01-01",
+        "value": "2144"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-02-01",
+        "value": "2207"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-03-01",
+        "value": "1864"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-04-01",
+        "value": "2061"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-05-01",
+        "value": "2025"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-06-01",
+        "value": "2068"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-07-01",
+        "value": "2054"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-08-01",
+        "value": "2095"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-09-01",
+        "value": "2151"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-10-01",
+        "value": "2065"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-11-01",
+        "value": "2147"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-12-01",
+        "value": "1994"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-01-01",
+        "value": "2273"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-02-01",
+        "value": "2119"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-03-01",
+        "value": "1969"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-04-01",
+        "value": "1821"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-05-01",
+        "value": "1942"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-06-01",
+        "value": "1802"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-07-01",
+        "value": "1737"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-08-01",
+        "value": "1650"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-09-01",
+        "value": "1720"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-10-01",
+        "value": "1491"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-11-01",
+        "value": "1570"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-12-01",
+        "value": "1649"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-01-01",
+        "value": "1409"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-02-01",
+        "value": "1480"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-03-01",
+        "value": "1495"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-04-01",
+        "value": "1490"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-05-01",
+        "value": "1415"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-06-01",
+        "value": "1448"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-07-01",
+        "value": "1354"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-08-01",
+        "value": "1330"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-09-01",
+        "value": "1183"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-10-01",
+        "value": "1264"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-11-01",
+        "value": "1197"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-12-01",
+        "value": "1037"
+      }
+    ]
+  },
+  "FEDFUNDS": {
+    "realtime_start": "2026-12-11",
+    "realtime_end": "2026-12-11",
+    "observation_start": "1984-01-01",
+    "observation_end": "2007-12-31",
+    "units": "lin",
+    "output_type": 1,
+    "file_type": "json",
+    "order_by": "observation_date",
+    "sort_order": "asc",
+    "count": 288,
+    "offset": 0,
+    "limit": 100000,
+    "observations": [
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-01-01",
+        "value": "9.56"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-02-01",
+        "value": "9.59"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-03-01",
+        "value": "9.91"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-04-01",
+        "value": "10.29"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-05-01",
+        "value": "10.32"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-06-01",
+        "value": "11.06"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-07-01",
+        "value": "11.23"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-08-01",
+        "value": "11.64"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-09-01",
+        "value": "11.30"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-10-01",
+        "value": "9.99"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-11-01",
+        "value": "9.43"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1984-12-01",
+        "value": "8.38"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-01-01",
+        "value": "8.35"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-02-01",
+        "value": "8.50"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-03-01",
+        "value": "8.58"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-04-01",
+        "value": "8.27"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-05-01",
+        "value": "7.97"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-06-01",
+        "value": "7.53"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-07-01",
+        "value": "7.88"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-08-01",
+        "value": "7.90"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-09-01",
+        "value": "7.92"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-10-01",
+        "value": "7.99"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-11-01",
+        "value": "8.05"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1985-12-01",
+        "value": "8.27"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-01-01",
+        "value": "8.14"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-02-01",
+        "value": "7.86"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-03-01",
+        "value": "7.48"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-04-01",
+        "value": "6.99"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-05-01",
+        "value": "6.85"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-06-01",
+        "value": "6.92"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-07-01",
+        "value": "6.56"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-08-01",
+        "value": "6.17"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-09-01",
+        "value": "5.89"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-10-01",
+        "value": "5.85"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-11-01",
+        "value": "6.04"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1986-12-01",
+        "value": "6.91"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-01-01",
+        "value": "6.43"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-02-01",
+        "value": "6.10"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-03-01",
+        "value": "6.13"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-04-01",
+        "value": "6.37"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-05-01",
+        "value": "6.85"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-06-01",
+        "value": "6.73"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-07-01",
+        "value": "6.58"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-08-01",
+        "value": "6.73"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-09-01",
+        "value": "7.22"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-10-01",
+        "value": "7.29"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-11-01",
+        "value": "6.69"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1987-12-01",
+        "value": "6.77"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-01-01",
+        "value": "6.83"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-02-01",
+        "value": "6.58"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-03-01",
+        "value": "6.58"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-04-01",
+        "value": "6.87"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-05-01",
+        "value": "7.09"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-06-01",
+        "value": "7.51"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-07-01",
+        "value": "7.75"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-08-01",
+        "value": "8.01"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-09-01",
+        "value": "8.19"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-10-01",
+        "value": "8.30"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-11-01",
+        "value": "8.35"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1988-12-01",
+        "value": "8.76"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-01-01",
+        "value": "9.12"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-02-01",
+        "value": "9.36"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-03-01",
+        "value": "9.85"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-04-01",
+        "value": "9.84"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-05-01",
+        "value": "9.81"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-06-01",
+        "value": "9.53"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-07-01",
+        "value": "9.24"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-08-01",
+        "value": "8.99"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-09-01",
+        "value": "9.02"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-10-01",
+        "value": "8.84"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-11-01",
+        "value": "8.55"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1989-12-01",
+        "value": "8.45"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-01-01",
+        "value": "8.23"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-02-01",
+        "value": "8.24"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-03-01",
+        "value": "8.28"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-04-01",
+        "value": "8.26"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-05-01",
+        "value": "8.18"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-06-01",
+        "value": "8.29"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-07-01",
+        "value": "8.15"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-08-01",
+        "value": "8.13"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-09-01",
+        "value": "8.20"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-10-01",
+        "value": "8.11"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-11-01",
+        "value": "7.81"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1990-12-01",
+        "value": "7.31"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-01-01",
+        "value": "6.91"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-02-01",
+        "value": "6.25"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-03-01",
+        "value": "6.12"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-04-01",
+        "value": "5.91"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-05-01",
+        "value": "5.78"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-06-01",
+        "value": "5.90"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-07-01",
+        "value": "5.82"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-08-01",
+        "value": "5.66"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-09-01",
+        "value": "5.45"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-10-01",
+        "value": "5.21"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-11-01",
+        "value": "4.81"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1991-12-01",
+        "value": "4.43"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-01-01",
+        "value": "4.03"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-02-01",
+        "value": "4.06"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-03-01",
+        "value": "3.98"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-04-01",
+        "value": "3.73"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-05-01",
+        "value": "3.82"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-06-01",
+        "value": "3.76"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-07-01",
+        "value": "3.25"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-08-01",
+        "value": "3.30"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-09-01",
+        "value": "3.22"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-10-01",
+        "value": "3.10"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-11-01",
+        "value": "3.09"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1992-12-01",
+        "value": "2.92"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-01-01",
+        "value": "3.02"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-02-01",
+        "value": "3.03"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-03-01",
+        "value": "3.07"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-04-01",
+        "value": "2.96"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-05-01",
+        "value": "3.00"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-06-01",
+        "value": "3.04"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-07-01",
+        "value": "3.06"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-08-01",
+        "value": "3.03"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-09-01",
+        "value": "3.09"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-10-01",
+        "value": "2.99"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-11-01",
+        "value": "3.02"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1993-12-01",
+        "value": "2.96"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-01-01",
+        "value": "3.05"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-02-01",
+        "value": "3.25"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-03-01",
+        "value": "3.34"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-04-01",
+        "value": "3.56"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-05-01",
+        "value": "4.01"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-06-01",
+        "value": "4.25"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-07-01",
+        "value": "4.26"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-08-01",
+        "value": "4.47"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-09-01",
+        "value": "4.73"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-10-01",
+        "value": "4.76"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-11-01",
+        "value": "5.29"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1994-12-01",
+        "value": "5.45"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-01-01",
+        "value": "5.53"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-02-01",
+        "value": "5.92"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-03-01",
+        "value": "5.98"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-04-01",
+        "value": "6.05"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-05-01",
+        "value": "6.01"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-06-01",
+        "value": "6.00"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-07-01",
+        "value": "5.85"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-08-01",
+        "value": "5.74"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-09-01",
+        "value": "5.80"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-10-01",
+        "value": "5.76"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-11-01",
+        "value": "5.80"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1995-12-01",
+        "value": "5.60"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-01-01",
+        "value": "5.56"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-02-01",
+        "value": "5.22"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-03-01",
+        "value": "5.31"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-04-01",
+        "value": "5.22"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-05-01",
+        "value": "5.24"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-06-01",
+        "value": "5.27"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-07-01",
+        "value": "5.40"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-08-01",
+        "value": "5.22"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-09-01",
+        "value": "5.30"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-10-01",
+        "value": "5.24"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-11-01",
+        "value": "5.31"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1996-12-01",
+        "value": "5.29"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-01-01",
+        "value": "5.25"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-02-01",
+        "value": "5.19"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-03-01",
+        "value": "5.39"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-04-01",
+        "value": "5.51"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-05-01",
+        "value": "5.50"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-06-01",
+        "value": "5.56"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-07-01",
+        "value": "5.52"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-08-01",
+        "value": "5.54"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-09-01",
+        "value": "5.54"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-10-01",
+        "value": "5.50"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-11-01",
+        "value": "5.52"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1997-12-01",
+        "value": "5.50"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-01-01",
+        "value": "5.56"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-02-01",
+        "value": "5.51"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-03-01",
+        "value": "5.49"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-04-01",
+        "value": "5.45"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-05-01",
+        "value": "5.49"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-06-01",
+        "value": "5.56"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-07-01",
+        "value": "5.54"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-08-01",
+        "value": "5.55"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-09-01",
+        "value": "5.51"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-10-01",
+        "value": "5.07"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-11-01",
+        "value": "4.83"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1998-12-01",
+        "value": "4.68"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-01-01",
+        "value": "4.63"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-02-01",
+        "value": "4.76"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-03-01",
+        "value": "4.81"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-04-01",
+        "value": "4.74"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-05-01",
+        "value": "4.74"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-06-01",
+        "value": "4.76"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-07-01",
+        "value": "4.99"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-08-01",
+        "value": "5.07"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-09-01",
+        "value": "5.22"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-10-01",
+        "value": "5.20"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-11-01",
+        "value": "5.42"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "1999-12-01",
+        "value": "5.30"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-01-01",
+        "value": "5.45"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-02-01",
+        "value": "5.73"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-03-01",
+        "value": "5.85"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-04-01",
+        "value": "6.02"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-05-01",
+        "value": "6.27"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-06-01",
+        "value": "6.53"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-07-01",
+        "value": "6.54"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-08-01",
+        "value": "6.50"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-09-01",
+        "value": "6.52"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-10-01",
+        "value": "6.51"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-11-01",
+        "value": "6.51"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2000-12-01",
+        "value": "6.40"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-01-01",
+        "value": "5.98"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-02-01",
+        "value": "5.49"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-03-01",
+        "value": "5.31"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-04-01",
+        "value": "4.8"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-05-01",
+        "value": "4.21"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-06-01",
+        "value": "3.97"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-07-01",
+        "value": "3.77"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-08-01",
+        "value": "3.65"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-09-01",
+        "value": "3.07"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-10-01",
+        "value": "2.49"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-11-01",
+        "value": "2.09"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2001-12-01",
+        "value": "1.82"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-01-01",
+        "value": "1.73"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-02-01",
+        "value": "1.74"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-03-01",
+        "value": "1.73"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-04-01",
+        "value": "1.75"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-05-01",
+        "value": "1.75"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-06-01",
+        "value": "1.75"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-07-01",
+        "value": "1.73"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-08-01",
+        "value": "1.74"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-09-01",
+        "value": "1.75"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-10-01",
+        "value": "1.75"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-11-01",
+        "value": "1.34"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2002-12-01",
+        "value": "1.24"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-01-01",
+        "value": "1.24"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-02-01",
+        "value": "1.26"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-03-01",
+        "value": "1.25"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-04-01",
+        "value": "1.26"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-05-01",
+        "value": "1.26"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-06-01",
+        "value": "1.22"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-07-01",
+        "value": "1.01"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-08-01",
+        "value": "1.03"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-09-01",
+        "value": "1.01"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-10-01",
+        "value": "1.01"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-11-01",
+        "value": "1.00"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2003-12-01",
+        "value": "0.98"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-01-01",
+        "value": "1.00"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-02-01",
+        "value": "1.01"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-03-01",
+        "value": "1.00"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-04-01",
+        "value": "1.00"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-05-01",
+        "value": "1.00"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-06-01",
+        "value": "1.03"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-07-01",
+        "value": "1.26"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-08-01",
+        "value": "1.43"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-09-01",
+        "value": "1.61"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-10-01",
+        "value": "1.76"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-11-01",
+        "value": "1.93"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2004-12-01",
+        "value": "2.16"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-01-01",
+        "value": "2.28"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-02-01",
+        "value": "2.50"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-03-01",
+        "value": "2.63"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-04-01",
+        "value": "2.79"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-05-01",
+        "value": "3.00"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-06-01",
+        "value": "3.04"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-07-01",
+        "value": "3.26"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-08-01",
+        "value": "3.50"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-09-01",
+        "value": "3.62"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-10-01",
+        "value": "3.78"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-11-01",
+        "value": "4.00"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2005-12-01",
+        "value": "4.16"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-01-01",
+        "value": "4.29"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-02-01",
+        "value": "4.49"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-03-01",
+        "value": "4.59"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-04-01",
+        "value": "4.79"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-05-01",
+        "value": "4.94"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-06-01",
+        "value": "4.99"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-07-01",
+        "value": "5.24"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-08-01",
+        "value": "5.25"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-09-01",
+        "value": "5.25"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-10-01",
+        "value": "5.25"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-11-01",
+        "value": "5.25"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2006-12-01",
+        "value": "5.24"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-01-01",
+        "value": "5.25"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-02-01",
+        "value": "5.26"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-03-01",
+        "value": "5.26"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-04-01",
+        "value": "5.25"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-05-01",
+        "value": "5.25"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-06-01",
+        "value": "5.25"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-07-01",
+        "value": "5.26"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-08-01",
+        "value": "5.02"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-09-01",
+        "value": "4.94"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-10-01",
+        "value": "4.76"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-11-01",
+        "value": "4.49"
+      },
+      {
+        "realtime_start": "2026-12-11",
+        "realtime_end": "2026-12-11",
+        "date": "2007-12-01",
+        "value": "4.24"
+      }
+    ]
+  }
+}
