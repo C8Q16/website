@@ -1,26 +1,20 @@
 ---
-title: "When the Fed Tightens: A Bayesian SVAR Study of US Homebuilding"
-subtitle: "Tracing Monetary Policy Shocks with MCMC and Posterior Impulse Responses"
+title: "Predicting Football Injuries Before the Season Starts"
+subtitle: "A Complete Machine-Learning Workflow with Logistic Regression and SVM"
 author: "Yixin Yang"
-date: "2026-12-12"
-categories: [Macroeconomics, Bayesian Analysis, Python]
+date: "2026-12-07"
+categories: [Machine Learning, Python, Sports Analytics]
 format:
   html:
     toc: true
     number-sections: false
     fig-cap-location: bottom
     theme: cosmo
-    embed-resources: true
-    code-fold: true
-execute:
-  enabled: false
 resources:
-  - blog11_housing_svar.ipynb
-  - results/fred_raw.csv
-  - results/model_data.csv
-  - results/mcmc_diagnostics.csv
-  - results/irf_summary.csv
-  - results/run_metadata.json
+  - blog10_analysis.py
+  - data.xlsx
+  - requirements.txt
+  - test_results.csv
 ---
 
 *Computational Methods for Economists — Blog Post 10*
